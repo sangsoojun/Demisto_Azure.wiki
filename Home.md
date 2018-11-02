@@ -1,4 +1,4 @@
-## Overview
+![](https://tatooine.demisto.com/#/WarRoom/playground/214@8841c788-61fc-4ae6-82c5-6cfb6ae01c6d)## Overview
 ---
 This integration was integrated and tested with version xx of Azure Compute
 ## Azure Compute Playbook
@@ -54,7 +54,7 @@ List the VM instances in the Resource Group specified
 !azure-vm-list-instances resource_group=Test-ResourceGroup
 ##### Context Example
 ##### Human Readable Output
-![](https://tatooine.demisto.com/#/WarRoom/playground/214@8841c788-61fc-4ae6-82c5-6cfb6ae01c6d)
+[[https://tatooine.demisto.com/#/WarRoom/playground/214@8841c788-61fc-4ae6-82c5-6cfb6ae01c6d]]
 
 ### azure-vm-start-instance
 ---
