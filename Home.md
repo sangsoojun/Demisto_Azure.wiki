@@ -44,10 +44,17 @@ List the VM instances in the Resource Group specified
 | --- | --- | --- |
 | resource_group | Resource Group of the VMs | True | 
 ##### Context Output
-There is no context output for this command.
+| **Path** | **Type** | **Description** |
+| --- | --- | --- |
+| Azure.Compute.Name | string | Name of the virtual machine | 
+| Azure.Compute.Location | string | Location of the Virtual Machine | 
+| Azure.Compute.provisioning_State | string | Provisioning State of the VM | 
+| Azure.Compute.Resource_Group | string | Resource group where the VM resides in | 
 ##### Command Example
+!azure-vm-list-instances resource_group=Test-ResourceGroup
 ##### Context Example
 ##### Human Readable Output
+![](https://tatooine.demisto.com/#/WarRoom/playground/214@8841c788-61fc-4ae6-82c5-6cfb6ae01c6d)
 
 ### azure-vm-start-instance
 ---
@@ -60,7 +67,10 @@ Start a specified VM in the Resource Group
 | resource_group | Resource Group name where the VM resides  | True | 
 | virtual_machine_name | Name of the VM to start  | True | 
 ##### Context Output
-There is no context output for this command.
+| **Path** | **Type** | **Description** |
+| --- | --- | --- |
+| Azure.Compute.Name | string | Name of the VM to start | 
+| Azure.Compute.Resource_Group | string | Resource group the VM resides in. | 
 ##### Command Example
 ##### Context Example
 ##### Human Readable Output
@@ -76,7 +86,10 @@ Stop a specified VM in the Resource Group
 | resource_group | Resource Group name where the VM resides | True | 
 | virtual_machine_name | Name of the VM to be stopped  | True | 
 ##### Context Output
-There is no context output for this command.
+| **Path** | **Type** | **Description** |
+| --- | --- | --- |
+| Azure.Compute.Name | unknown | Name of the VM to start | 
+| Azure.Compute.Resource_Group | unknown | Resource group the VM resides in. | 
 ##### Command Example
 ##### Context Example
 ##### Human Readable Output
@@ -92,7 +105,14 @@ Get the properties of a specified Virtual Machine
 | resource_group | Resource group where the VM resides | True | 
 | virtual_machine_name | Name of the virtual machine whose details are needed | True | 
 ##### Context Output
-There is no context output for this command.
+| **Path** | **Type** | **Description** |
+| --- | --- | --- |
+| Azure.Compute.Name | string | Name of the VM to be powered off | 
+| Azure.Compute.id | string | ID of the VM  | 
+| Azure.Compute.Size | string | Size of the deployed VM | 
+| Azure.Compute.OS | string | OS running in the specified VM | 
+| Azure.Compute.ProvisioningState | string | Provisioning state of the deployed VM | 
+| Azure.Compute.Location | string | Location that the specified VM is running in | 
 ##### Command Example
 ##### Context Example
 ##### Human Readable Output
@@ -108,9 +128,12 @@ Create a 2016-Datacentre Windows Server VM with DemistoUser as the Username
 | resource_group | Resource group to create the VM | True | 
 | virtual_machine_name | Name of the virtual machine to create | True | 
 | location | Location to create the VM | True | 
-| Nic_ID | Network Interface ID to link the VM with | True | 
+| Nic_ID | Network Interface ID to link the VM with. This has to be created from the Azure Portal | True | 
 ##### Context Output
-There is no context output for this command.
+| **Path** | **Type** | **Description** |
+| --- | --- | --- |
+| Azure.Compute.Name | unknown | Name of the VM to start | 
+| Azure.Compute.Resource_Group | unknown | Resource group the VM resides in. | 
 ##### Command Example
 ##### Context Example
 ##### Human Readable Output
