@@ -51,11 +51,11 @@ List the VM instances in the Resource Group specified
 | Azure.Compute.provisioning_State | string | Provisioning State of the VM | 
 | Azure.Compute.Resource_Group | string | Resource group where the VM resides in | 
 ##### Command Example
-!azure-vm-list-instances resource_group=Test-ResourceGroup
+![](https://res.cloudinary.com/soocloud/image/upload/v1541130448/listVM_command.png)
 ##### Context Example
+![](https://res.cloudinary.com/soocloud/image/upload/v1541130698/listVM_contextdata.png)
 ##### Human Readable Output
-![](https://tatooine.demisto.com/#/WarRoom/playground/214@8841c788-61fc-4ae6-82c5-6cfb6ae01c6d)
-
+![](https://res.cloudinary.com/soocloud/image/upload/v1541130698/listVM_humanreadable.png)
 ### azure-vm-start-instance
 ---
 Start a specified VM in the Resource Group
@@ -91,9 +91,11 @@ Stop a specified VM in the Resource Group
 | Azure.Compute.Name | unknown | Name of the VM to start | 
 | Azure.Compute.Resource_Group | unknown | Resource group the VM resides in. | 
 ##### Command Example
+![](https://res.cloudinary.com/soocloud/image/upload/v1541130798/poweroffVM_command.png)
 ##### Context Example
+![](https://res.cloudinary.com/soocloud/image/upload/v1541131319/poweroffVM_contextdata.png)
 ##### Human Readable Output
-
+![](https://res.cloudinary.com/soocloud/image/upload/v1541130854/poweroffVM_humanreadable.png)
 ### azure-vm-get-instance-details
 ---
 Get the properties of a specified Virtual Machine
