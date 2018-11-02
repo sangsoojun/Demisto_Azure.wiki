@@ -72,9 +72,11 @@ Start a specified VM in the Resource Group
 | Azure.Compute.Name | string | Name of the VM to start | 
 | Azure.Compute.Resource_Group | string | Resource group the VM resides in. | 
 ##### Command Example
+![](https://res.cloudinary.com/soocloud/image/upload/v1541131584/startVM-command.png)
 ##### Context Example
+![](https://res.cloudinary.com/soocloud/image/upload/v1541131681/startVM-contextdata.png)
 ##### Human Readable Output
-
+![](https://res.cloudinary.com/soocloud/image/upload/v1541131681/startVM-humanread.png)
 ### azure-vm-poweroff-instance
 ---
 Stop a specified VM in the Resource Group
@@ -116,9 +118,11 @@ Get the properties of a specified Virtual Machine
 | Azure.Compute.ProvisioningState | string | Provisioning state of the deployed VM | 
 | Azure.Compute.Location | string | Location that the specified VM is running in | 
 ##### Command Example
+![](https://res.cloudinary.com/soocloud/image/upload/v1541132057/getVM-command.png)
 ##### Context Example
+![](https://res.cloudinary.com/soocloud/image/upload/v1541132058/getVM-contextdata.png)
 ##### Human Readable Output
-
+![](https://res.cloudinary.com/soocloud/image/upload/v1541132058/getVM-humanread.png)
 ### azure-vm-create-instance
 ---
 Create a 2016-Datacentre Windows Server VM with DemistoUser as the Username
@@ -137,9 +141,11 @@ Create a 2016-Datacentre Windows Server VM with DemistoUser as the Username
 | Azure.Compute.Name | unknown | Name of the VM to start | 
 | Azure.Compute.Resource_Group | unknown | Resource group the VM resides in. | 
 ##### Command Example
+![](https://res.cloudinary.com/soocloud/image/upload/v1541132655/createVM-command.png)
 ##### Context Example
+![](https://res.cloudinary.com/soocloud/image/upload/v1541132656/createVM-contextdata.png)
 ##### Human Readable Output
-
+![](https://res.cloudinary.com/soocloud/image/upload/v1541132656/CreateVM-humanread.png)
 
 ## Additional information:
 
