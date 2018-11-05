@@ -4,6 +4,11 @@ This integration was integrated and tested with version 1.0 of Azure Compute
 ## Azure Compute Playbook
 ---
 ## Use cases
+1. List all VM instances for a subscription
+2. Start a specific VM instance
+3. Power-off (stop) a specific VM instance
+4. Retrieve information of a specific VM instance
+5. Create a specific VM instance
 ---
 
 ## Configure Azure Compute on Demisto
