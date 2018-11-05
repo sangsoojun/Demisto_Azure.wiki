@@ -1,6 +1,6 @@
 ![](https://tatooine.demisto.com/#/WarRoom/playground/214@8841c788-61fc-4ae6-82c5-6cfb6ae01c6d)## Overview
 ---
-This integration was integrated and tested with version xx of Azure Compute
+This integration was integrated and tested with version 1.0 of Azure Compute
 ## Azure Compute Playbook
 ---
 ## Use cases
