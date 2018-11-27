@@ -10,6 +10,24 @@ This integration was integrated and tested with version 1.0 of Azure Compute
 4. Retrieve information of a specific VM instance
 5. Create a specific VM instance
 ---
+---
+
+## Configure Azure Compute on Demisto
+---
+1. Go to Microsoft Azure Portal and execute Cloud Shell
+2. Execute the following command
+![](https://res.cloudinary.com/soojun/image/upload/v1543282108/rbac_command_u2aidu.png)
+3. Check the results
+
+![](https://res.cloudinary.com/soojun/image/upload/v1543282172/rbac_result_uyykrx.png)
+
+4. Go to Demisto and navigate to 'Azure Compute', click the 'integration instance settings' and match the results 
+4.1. Type in the  “tenant” in the rbac command results in the ‘The tenant ID of the subscription’ section
+4.2. Type in the “appId” in the rback command results in the ‘Application ID of the Azure Active Directory Registration’ section
+4.3. Type in the “password” in the rbac command results in the ‘Client secret of the application’ section
+4.4. Type in your subscription id in the ‘Subscription Id for the Azure subscription’ section
+
+Click the ‘Test’ button. And if it has no errors, click the ‘Done’ button
 
 ## Configure Azure Compute on Demisto
 ---
