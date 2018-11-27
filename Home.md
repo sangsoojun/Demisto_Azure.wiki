@@ -155,7 +155,7 @@ Create a 2016-Datacentre Windows Server VM with DemistoUser as the Username
 ##### Context Example
 ![](https://res.cloudinary.com/soocloud/image/upload/v1541132656/createVM-contextdata.png)
 ##### Human Readable Output
-![](https://res.cloudinary.com/soocloud/image/upload/v1541132656/CreateVM-humanread.png)
+![](https://res.cloudinary.com/soojun/image/upload/v1543279370/createvm_result_mox345.png)
 
 ## Additional information:
 
