@@ -12,7 +12,7 @@ This integration was integrated and tested with version 1.0 of Azure Compute
 ---
 ---
 
-## Configure Azure Compute on Demisto
+## Get Azure Credentials
 ---
 1. Go to Microsoft Azure Portal and execute Cloud Shell
 2. Execute the following command
