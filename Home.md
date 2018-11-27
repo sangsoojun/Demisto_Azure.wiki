@@ -140,13 +140,18 @@ Create a 2016-Datacentre Windows Server VM with DemistoUser as the Username
 | virtual_machine_name | Name of the virtual machine to create | True | 
 | location | Location to create the VM | True | 
 | Nic_ID | Network Interface ID to link the VM with. This has to be created from the Azure Portal | True | 
+| offer | Offering name of the image | True |
+| publisher | Publisher Name of the image | True |
+| sku | SKU of the image to be used | True |
+| version | Version of the image | True |
+| VM_Size | Size of the Virtual Machine to deploy | True |
 ##### Context Output
 | **Path** | **Type** | **Description** |
 | --- | --- | --- |
 | Azure.Compute.Name | unknown | Name of the VM to start | 
 | Azure.Compute.Resource_Group | unknown | Resource group the VM resides in. | 
 ##### Command Example
-![](https://res.cloudinary.com/soocloud/image/upload/v1541132655/createVM-command.png)
+![](https://res.cloudinary.com/soojun/image/upload/v1543279243/createvm_command_morm21.png)
 ##### Context Example
 ![](https://res.cloudinary.com/soocloud/image/upload/v1541132656/createVM-contextdata.png)
 ##### Human Readable Output
