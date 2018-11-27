@@ -1,7 +1,7 @@
-![](https://tatooine.demisto.com/#/WarRoom/playground/214@8841c788-61fc-4ae6-82c5-6cfb6ae01c6d)## Overview
+![](https://tatooine.demisto.com/#/WarRoom/playground/214@8841c788-61fc-4ae6-82c5-6cfb6ae01c6d)Overview
 ---
 This integration was integrated and tested with version 1.0 of Azure Compute
-## Azure Compute Playbook
+Azure Compute Playbook
 ---
 ## Use cases
 1. List all VM instances for a subscription
@@ -28,7 +28,7 @@ This integration was integrated and tested with version 1.0 of Azure Compute
 4.4. Type in your subscription id in the ‘Subscription Id for the Azure subscription’ section
 
 Click the ‘Test’ button. And if it has no errors, click the ‘Done’ button
-
+---
 ## Configure Azure Compute on Demisto
 ---
 
@@ -44,8 +44,6 @@ You should configure the following settings:
   * __Subscription ID for the Azure subscription__
   * __Trust any certificate (unsecure)__
 4. Click __Test__ to validate the URLs, token, and connection.
-
-## Fetched Incidents Data
 ---
 
 ## Commands
@@ -175,16 +173,3 @@ Create a 2016-Datacentre Windows Server VM with DemistoUser as the Username
 ##### Human Readable Output
 ![](https://res.cloudinary.com/soojun/image/upload/v1543279370/createvm_result_mox345.png)
 
-## Additional information:
-
-## Known limitations:
-## Troubleshooting:
-
-## Possible Errors (DO NOT PUBLISH ON ZENDESK):
-* 'Error: %s\nDescription:%s' % (data.get('title'
-* 'Error: %s\n' % (response['error']['message']
-* 'Error: %s\n' % (response['error']['message']
-* 'Error: %s\n' % (response['error']['message']
-* 'Error: %s\n' % (response['error']['message']
-* 'Error: %s\n' % (response['error']['message']
-* 'Error in Authorization [%d] - %s' % (r.status_code, r.text
